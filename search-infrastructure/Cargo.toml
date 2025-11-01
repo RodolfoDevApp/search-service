@@ -1,0 +1,22 @@
+[package]
+name = "search-infrastructure"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.100"
+config = "0.15.18"
+dotenvy = "0.15.7"
+eventshop-messaging-core = "0.1.2"
+eventshop-messaging-rabbitmq = "0.1.2"
+futures-util = "0.3.31"
+lapin = { version = "3.7.1", features = ["rustls"] }
+prometheus = "0.14.0"
+search-domain = { path = "../search-domain" }
+serde = { version = "1.0.228", features = ["derive"] }
+sled = "0.34.7"
+tantivy = "0.25.0"
+thiserror = "2.0.17"
+tokio = { version = "1.48.0", features = ["macros", "rt-multi-thread", "time", "fs"] }
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.20", features = ["env-filter", "fmt"] }

@@ -1,0 +1,10 @@
+[package]
+name = "search-application"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.100"
+async-trait = "0.1.89"
+search-domain = { path = "../search-domain" }
+serde = { version = "1.0.228", features = ["derive"] }

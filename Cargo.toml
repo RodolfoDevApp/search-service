@@ -3,6 +3,6 @@ members = [
   "search-domain",
   "search-application",
   "search-infrastructure",
-  "search-api"
+  "search-api",
 ]
 resolver = "2"

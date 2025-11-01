@@ -1,2 +1,10 @@
-target/
-**/.env
+/target
+**/target
+/.vscode
+/.idea
+*.iml
+.DS_Store
+.env
+.env.local
+.env.container
+/data
