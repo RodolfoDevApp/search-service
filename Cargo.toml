@@ -1,0 +1,8 @@
+[workspace]
+members = [
+  "search-domain",
+  "search-application",
+  "search-infrastructure",
+  "search-api"
+]
+resolver = "2"
