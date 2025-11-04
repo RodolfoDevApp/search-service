@@ -1,0 +1,19 @@
+service:
+  name: "search-service"
+  version: "0.1.0"
+
+http:
+  port: 8090
+
+rabbit:
+  uri: "amqp://admin:admin@localhost:5672/%2f"    # RabbitMQ de tu Docker local
+  exchange: "catalog.events"
+  queue: "search.product-events.v1"
+  prefetch: 32
+  retry_ttl_ms: 30000
+
+index:
+  dir: "./data/index"
+
+idempotency:
+  dir: "./data/idem"

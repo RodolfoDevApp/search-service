@@ -4,19 +4,27 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-anyhow = "1.0.100"
-config = "0.15.18"
-dotenvy = "0.15.7"
+anyhow = "1"
+async-trait = "0.1"
+axum = { version = "0.7", features = ["macros", "json"] }
+chrono = { version = "0.4", features = ["serde", "clock"] }
+config = "0.14"
+dotenvy = "0.15"
+parking_lot = "0.12"
+search-application = { path = "../search-application" }
+search-domain = { path = "../search-domain" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sled = "0.34"
+tantivy = "0.22"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+once_cell = "1.19"
+prometheus = "0.13"
+amq-protocol-uri = "7"
+
 eventshop-messaging-core = "0.1.2"
 eventshop-messaging-rabbitmq = "0.1.2"
-futures-util = "0.3.31"
-lapin = { version = "3.7.1", features = ["rustls"] }
-prometheus = "0.14.0"
-search-domain = { path = "../search-domain" }
-serde = { version = "1.0.228", features = ["derive"] }
-sled = "0.34.7"
-tantivy = "0.25.0"
-thiserror = "2.0.17"
-tokio = { version = "1.48.0", features = ["macros", "rt-multi-thread", "time", "fs"] }
-tracing = "0.1.41"
-tracing-subscriber = { version = "0.3.20", features = ["env-filter", "fmt"] }
+
